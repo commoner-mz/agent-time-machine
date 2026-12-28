@@ -1,0 +1,5 @@
+[
+  {"id":"E1","key":"demo:2024:revenue","published_at":"2025-01-06T14:00:00Z","text":"FY2024 revenue estimate: USD 80m.","source":"Synthetic preliminary release"},
+  {"id":"E2","key":"demo:2024:revenue","published_at":"2025-01-07T14:00:00Z","text":"FY2024 revenue revised to USD 78m.","source":"Synthetic correction"},
+  {"id":"E3","key":"demo:2024:income","published_at":"2025-01-08T14:00:00Z","text":"FY2024 net income: USD 12m.","source":"Synthetic earnings release"}
+]
